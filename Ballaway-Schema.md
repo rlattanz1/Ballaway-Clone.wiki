@@ -11,7 +11,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `username, unique: true`
++ index on `username`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many reviews` (foreign key author_id 'has many' association)
@@ -25,20 +25,28 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
 | `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `rating`             | integer   | not null                       |
+| `title`              | string    | not null                       |
+| `value`              | integer   | not null                       |
+| `quality`            | integer   | not null                       |
+| `durability`         | integer   | not null                       |
+| `author_id`          | bigint    | not null, indexed, foreign key |
+| `product_id`         | bigint    | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `author_id` references to_table `users` 
-+ index on `author_id`
++ `product_id` references to_table `products` 
++  index on `author_id`
 + `belongs_to author` (foreign key user_id with a 'has one' association)
   
 ## `Products`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key |
-| `review_id`       | bigint    | not null, indexed, foreign key |             
+| `price`           | integer   | not null                       |
+| `description`     | text      | not null                       |
+| `specs`           | text      | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
