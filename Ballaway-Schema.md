@@ -55,7 +55,9 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `user_id`         | bigint    | not null, indexed, foreign key |
-| `product_id`      | bigint    | not null, indexed, foreign key |             
+| `product_id`      | bigint    | not null, indexed, foreign key |     
+| `price`           | integer   | not null                       |     
+| `quantity`        | integer   | not null                       |               
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
