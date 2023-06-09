@@ -5,7 +5,7 @@ Welcome to the Ballaway wiki!
 [Ballaway Live]()
 
 + [Feature List](https://github.com/rlattanz1/Ballaway-Clone/wiki/Features-List)
-+ [Schema](schema)
++ [Schema](https://github.com/rlattanz1/Ballaway-Clone/wiki/Ballaway-Schema)
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
 + [Backend routes](backend-routes)
