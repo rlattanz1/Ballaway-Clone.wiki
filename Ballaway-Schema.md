@@ -16,7 +16,7 @@
 + index on `session_token, unique: true`
 + `has_many reviews` (foreign key author_id 'has many' association)
 + `has_one cart` (foreign key user_id 'has one' association)
-+ `has_many products` (foreign key product_id 'has many' through 'carts' to 'products' association)
++ `has_many products` (foreign key product_id 'has many' through 'cart items' to 'products' association)
 + `has_many reviewed_products` (foreign key product_id 'has many' through 'products' to 'reviews' association)
 
   
@@ -47,10 +47,10 @@
 + index on `[:review_id, :user_id], unique: true`
 + `belongs_to review` (foreign key review_id 'has_many' association)
 + `belongs_to user` (foreign key user_id 'has_many' association)
-+ `has_many carts` (foreign key product_id 'has many' association)
++ `has_many cart items` (foreign key product_id 'has many' association)
 
 
-## `Carts`
+## `CartItems`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
