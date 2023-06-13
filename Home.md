@@ -8,4 +8,4 @@ Welcome to the Ballaway wiki!
 + [Schema](https://github.com/rlattanz1/Ballaway-Clone/wiki/Ballaway-Schema)
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
-+ [Backend routes](backend-routes)
++ [Backend routes](https://github.com/rlattanz1/Ballaway-Clone/wiki/Backend-Routes)
