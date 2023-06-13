@@ -62,14 +62,12 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key |
 | `product_id`      | bigint    | not null, indexed, foreign key |     
 | `price`           | integer   | not null                       |     
 | `quantity`        | integer   | not null                       |               
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `user_id` references `users`  
 + `product_id` references `products`
 + index on `[:product_id, :user_id], unique: true`
 + `belongs_to products` (foreign key product_id 'has_many' association)
