@@ -9,6 +9,7 @@
 ### `users`
 + `GET /api/users` - returns the user information of displayed reviews and for the User Search feature (index, show)
 + `POST /api/users` - sign up (create)
++ `DELETE /api/users` - delete account (destroy)
 
 ### `session`
 + `GET /api/session` - restore session
