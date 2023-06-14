@@ -11,10 +11,10 @@
 + `/users/:userId`
   + `UserProfile`
   + `ReviewIndex`
-    + `ChirpIndexItem`
+    + `ReviewIndexItem`
 + `/reviews/new`
   + `ReviewForm`(create)
-+ `/reviews/:chirpId`
++ `/reviews/:reviewId`
   + `ReviewShow`
-+ `/reviews/:chirpId/edit`
++ `/reviews/:reviewId/edit`
   + `ReviewForm` (update)
