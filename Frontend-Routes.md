@@ -5,15 +5,12 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/reviews`
-  + `ReviewIndex`
-    + `ReviewIndexItem`
 + `/users/:userId`
   + `UserProfile`
   + `ReviewIndex`
     + `ReviewIndexItem`
-  + `CartItemsIndex`
-    + `CartItemRemove`
++ `CartItemsIndex`
+  + `CartItemRemove`
 + `/reviews/new`
   + `ReviewForm`(create)
 + `/reviews/:reviewId`
@@ -24,3 +21,5 @@
   + `ProductIndex`
 + `/products/:productId`
   + `ProductShow`
+  + `ReviewIndex`
+    + `ReviewIndexItem`
