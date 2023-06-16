@@ -22,7 +22,8 @@ Ballaway, a Callaway clone, is a ecommerce site that allows users to purchase hi
   + Users have the ability to search for golf stores near their current location that carry callaway equipment
   + stores have their own star ratings based on the google rating of that store
 
-### 6. Product show and index (04/12, 1 day)
+### 6. Product show and index (04/12, 1 day) // move up to 2nd
+
   + Users can search for products through a search bar or look at a more comprehensive product list 
 
 ### 7. Production README (04/13, 1 day)
