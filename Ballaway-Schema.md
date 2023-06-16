@@ -56,7 +56,7 @@
 + `belongs_to review` (foreign key review_id 'has_many' association)
 + `belongs_to user` (foreign key user_id 'has_many' association)
 + `has_many cart items` (foreign key product_id 'has many' association)
-
+//add title/name column
 
 ## `CartItems`
 | column name       | data type | details                        |
@@ -72,3 +72,4 @@
 + index on `[:product_id, :user_id], unique: true`
 + `belongs_to products` (foreign key product_id 'has_many' association)
 + `belongs_to user` (foreign key user_id 'has_many' association)
+//user_id column
