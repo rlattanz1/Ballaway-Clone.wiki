@@ -44,6 +44,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
+| `name`            | text      | not null                       |  
 | `price`           | integer   | not null                       |
 | `description`     | text      | not null                       |
 | `specs`           | text      | not null                       |             
@@ -52,18 +53,17 @@
 
 + `user_id` references `users`  
 + `review_id` references `reviews`
-+ index on `[:review_id, :user_id], unique: true`
 + `belongs_to review` (foreign key review_id 'has_many' association)
 + `belongs_to user` (foreign key user_id 'has_many' association)
 + `has_many cart items` (foreign key product_id 'has many' association)
-//add title/name column
+
 
 ## `CartItems`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `product_id`      | bigint    | not null, indexed, foreign key |     
-| `price`           | integer   | not null                       |     
+| `product_id`      | bigint    | not null, indexed, foreign key | 
+| `user_id`         | bigint    | not null, indexed, foreign key |        
 | `quantity`        | integer   | not null                       |               
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -72,4 +72,3 @@
 + index on `[:product_id, :user_id], unique: true`
 + `belongs_to products` (foreign key product_id 'has_many' association)
 + `belongs_to user` (foreign key user_id 'has_many' association)
-//user_id column
