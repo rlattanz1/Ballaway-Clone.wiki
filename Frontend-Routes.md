@@ -13,8 +13,6 @@
   + `CartItemRemove`
 + `/reviews/new`
   + `ReviewForm`(create)
-+ `/reviews/:reviewId`
-  + `ReviewShow`
 + `/reviews/:reviewId/edit`
   + `ReviewForm` (update)
 + `/products`
