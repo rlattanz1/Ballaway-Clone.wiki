@@ -44,7 +44,8 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `name`            | string    | not null                       |  
+| `name`            | string    | not null, index                | 
+| `category`.       | string    | not null, index                |   
 | `price`           | integer   | not null                       |
 | `description`     | text      | not null                       |
 | `specs`           | text      | not null                       |             
